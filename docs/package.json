@@ -8,7 +8,7 @@
     "docs:build": "export NODE_OPTIONS=--openssl-legacy-provider && vuepress build docs"
   },
   "dependencies": {
-    "serialize-javascript": "^7.0.5"
+    "serialize-javascript": "^7.1.3"
   },
   "resolutions": {
     "lodash.template": "4.4.0"
